@@ -1,0 +1,1015 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:id="@+id/securityMainRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/topbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_4"
+            android:paddingEnd="@dimen/space_4">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@string/action_back"
+                android:src="@drawable/ic_close"
+                app:tint="@color/ink" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/security_title"
+                android:textAppearance="@style/TextAppearance.LingMou.PageTitle"
+                android:textColor="@color/ink" />
+
+            <TextView
+                android:id="@+id/tvLocalChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/core_ui_bg_badge_aqua"
+                android:paddingStart="@dimen/space_2"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/space_2"
+                android:paddingBottom="2dp"
+                android:text="@string/security_v33_chip_local"
+                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                android:textColor="@color/aqua" />
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_5">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/security_v33_eyebrow"
+                    android:textAppearance="@style/TextAppearance.LingMou.Eyebrow"
+                    android:textColor="@color/brand" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:text="@string/security_local_notice"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/aqua" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.LingMou.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_4">
+
+                        <TextView
+                            android:id="@+id/tvStatus"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.LingMou.Section"
+                            android:textColor="@color/ink"
+                            tools:text="尚未检查" />
+
+                        <TextView
+                            android:id="@+id/tvLastCheck"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <TextView
+                            android:id="@+id/tvRules"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_1"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <TextView
+                            android:id="@+id/tvScope"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:orientation="horizontal">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPlayProtect"
+                                style="@style/Widget.LingMou.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:tag="security.open_play_protect"
+                                android:text="@string/security_play_protect" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnOpenQuarantine"
+                                style="@style/Widget.LingMou.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:tag="privacy.vault.open"
+                                android:text="@string/security_v33_open_quarantine" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnQuickScan"
+                    style="@style/Widget.LingMou.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:tag="security.quick_scan"
+                    android:text="@string/security_quick_scan" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPickApk"
+                    style="@style/Widget.LingMou.Button.Tonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:tag="security.pick_apk"
+                    android:text="@string/security_pick_file" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnScanFolder"
+                    style="@style/Widget.LingMou.Button.Tonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:tag="security.scan_folder"
+                    android:text="@string/security_scan_folder" />
+
+                <LinearLayout
+                    android:id="@+id/layoutProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <FrameLayout
+                        android:layout_width="140dp"
+                        android:layout_height="140dp"
+                        android:layout_gravity="center_horizontal">
+
+                        <com.uoko.core.ui.widget.RingProgressView
+                            android:id="@+id/ringProgress"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            app:ringColor="@color/aqua"
+                            app:ringTrackColor="@color/divider" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvProgressBig"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.LingMou.Metric"
+                                android:textColor="@color/ink"
+                                tools:text="124" />
+
+                            <TextView
+                                android:id="@+id/tvProgressSub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                                android:textColor="@color/ink_secondary"
+                                tools:text="/ 200 项" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_3"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/security_v33_stage"
+                            android:textAppearance="@style/TextAppearance.LingMou.Label" />
+
+                        <TextView
+                            android:id="@+id/tvStageValue"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_2"
+                            android:layout_weight="1"
+                            android:background="@drawable/core_ui_bg_badge_aqua"
+                            android:ellipsize="end"
+                            android:gravity="end"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/space_2"
+                            android:paddingTop="2dp"
+                            android:paddingEnd="@dimen/space_2"
+                            android:paddingBottom="2dp"
+                            android:textAppearance="@style/TextAppearance.LingMou.Label"
+                            android:textColor="@color/aqua" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink_secondary" />
+
+                    <ProgressBar
+                        android:id="@+id/progressScan"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:indeterminateTint="@color/brand"
+                        android:progressTint="@color/aqua" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:background="@drawable/core_ui_bg_panel_soft"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_3">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="@dimen/space_2"
+                            android:text="@string/security_v33_local_title"
+                            android:textAppearance="@style/TextAppearance.LingMou.Body"
+                            android:textColor="@color/aqua"
+                            app:drawableStartCompat="@drawable/ic_check" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_1"
+                            android:text="@string/security_v33_local_desc"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_3"
+                        android:background="@drawable/core_ui_bg_panel_soft"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_3">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/security_v33_scope_title"
+                                android:textAppearance="@style/TextAppearance.LingMou.Section"
+                                android:textColor="@color/ink" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/security_v33_scope_view"
+                                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                                android:textColor="@color/brand" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/core_ui_bg_badge"
+                                android:paddingStart="@dimen/space_2"
+                                android:paddingTop="2dp"
+                                android:paddingEnd="@dimen/space_2"
+                                android:paddingBottom="2dp"
+                                android:text="@string/security_v33_scope_authorized"
+                                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                                android:textColor="@color/ink_secondary" />
+
+                            <TextView
+                                android:id="@+id/tvScopeValue"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/space_2"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="2"
+                                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                                android:textColor="@color/ink" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:text="@string/security_v33_scope_footer"
+                            android:textAppearance="@style/TextAppearance.LingMou.Meta"
+                            android:textColor="@color/ink_tertiary" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPauseResume"
+                            style="@style/Widget.LingMou.Button.Outlined"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="2"
+                            android:tag="security.scan.pause"
+                            android:text="@string/security_pause" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnCancel"
+                            style="@style/Widget.LingMou.Button.Text"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="2"
+                            android:tag="security.scan.cancel"
+                            android:text="@string/security_v33_cancel_scan" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvFindingsTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:text="@string/security_findings"
+                    android:textAppearance="@style/TextAppearance.LingMou.Section"
+                    android:textColor="@color/ink" />
+
+                <LinearLayout
+                    android:id="@+id/layoutFindings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:text="@string/security_op_log"
+                    android:textAppearance="@style/TextAppearance.LingMou.Section"
+                    android:textColor="@color/ink" />
+
+                <LinearLayout
+                    android:id="@+id/layoutLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/screenQuarantineConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/topbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_4"
+            android:paddingEnd="@dimen/space_4">
+
+            <ImageButton
+                android:id="@+id/btnQcBack"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@string/action_back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/ink" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/security_v33_qc_top"
+                android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                android:textColor="@color/ink" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/core_ui_bg_badge_amber"
+                android:paddingStart="@dimen/space_2"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/space_2"
+                android:paddingBottom="2dp"
+                android:text="@string/security_v33_chip_confirm"
+                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                android:textColor="@color/amber" />
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_5">
+
+                <ImageView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/core_ui_bg_icon_tile"
+                    android:contentDescription="@null"
+                    android:padding="@dimen/space_3"
+                    android:src="@drawable/ic_lock"
+                    app:tint="@color/aqua" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:gravity="center"
+                    android:text="@string/security_v33_qc_title"
+                    android:textAppearance="@style/TextAppearance.LingMou.Title"
+                    android:textColor="@color/ink" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:gravity="center"
+                    android:text="@string/security_v33_qc_subtitle"
+                    android:textAppearance="@style/TextAppearance.LingMou.Body.Soft"
+                    android:textColor="@color/ink_secondary" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.LingMou.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_4">
+
+                        <TextView
+                            android:id="@+id/tvQcFileName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                            android:textColor="@color/ink" />
+
+                        <TextView
+                            android:id="@+id/tvQcFileMeta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="@dimen/space_3"
+                            android:background="@color/divider" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_3"
+                            android:drawablePadding="@dimen/space_2"
+                            android:text="@string/security_v33_qc_line1"
+                            android:textAppearance="@style/TextAppearance.LingMou.Body"
+                            android:textColor="@color/aqua"
+                            app:drawableStartCompat="@drawable/ic_check" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:drawablePadding="@dimen/space_2"
+                            android:text="@string/security_v33_qc_line2"
+                            android:textAppearance="@style/TextAppearance.LingMou.Body"
+                            android:textColor="@color/amber"
+                            app:drawableStartCompat="@drawable/ic_info" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:background="@drawable/core_ui_bg_note_amber"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_3">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/security_v33_qc_note_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.Body"
+                        android:textColor="@color/amber"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_1"
+                        android:text="@string/security_v33_qc_note_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/on_amber_container" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_5">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnQcConfirm"
+                style="@style/Widget.LingMou.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:tag="security.quarantine.confirm"
+                android:text="@string/security_v33_qc_confirm" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnQcCancel"
+                style="@style/Widget.LingMou.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:maxLines="2"
+                android:text="@string/security_v33_qc_cancel" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/screenQuarantineZone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/topbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_4"
+            android:paddingEnd="@dimen/space_4">
+
+            <ImageButton
+                android:id="@+id/btnQzBack"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@string/action_back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/ink" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/security_v33_qz_top"
+                android:textAppearance="@style/TextAppearance.LingMou.PageTitle"
+                android:textColor="@color/ink" />
+
+            <ImageView
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@null"
+                android:padding="@dimen/space_3"
+                android:src="@drawable/ic_info"
+                app:tint="@color/ink_secondary" />
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_5">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/security_v33_qz_header"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_secondary" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:background="@drawable/core_ui_bg_panel_soft"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_3">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="@dimen/space_2"
+                        android:text="@string/security_v33_qz_notice_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.Body"
+                        android:textColor="@color/aqua"
+                        app:drawableStartCompat="@drawable/ic_lock" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_1"
+                        android:text="@string/security_v33_qz_notice_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink_secondary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvQzCount"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.LingMou.Section"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/security_v33_qz_retention"
+                        android:textAppearance="@style/TextAppearance.LingMou.Meta"
+                        android:textColor="@color/ink_tertiary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutQuarantineList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:orientation="vertical" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/security_v33_qz_log_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.Section"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/security_v33_qz_log_saved"
+                        android:textAppearance="@style/TextAppearance.LingMou.Meta"
+                        android:textColor="@color/ink_tertiary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutQuarantineLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/screenRemoveOriginal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/topbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_4"
+            android:paddingEnd="@dimen/space_4">
+
+            <ImageButton
+                android:id="@+id/btnRoBack"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@string/action_back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/ink" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/security_v33_ro_top"
+                android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                android:textColor="@color/ink" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/core_ui_bg_badge_amber"
+                android:paddingStart="@dimen/space_2"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/space_2"
+                android:paddingBottom="2dp"
+                android:text="@string/security_v33_chip_irreversible"
+                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                android:textColor="@color/amber" />
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_5">
+
+                <TextView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/core_ui_bg_badge_amber"
+                    android:gravity="center"
+                    android:text="!"
+                    android:textAppearance="@style/TextAppearance.LingMou.Title"
+                    android:textColor="@color/amber" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:gravity="center"
+                    android:text="@string/security_v33_ro_title"
+                    android:textAppearance="@style/TextAppearance.LingMou.Title"
+                    android:textColor="@color/ink" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:gravity="center"
+                    android:text="@string/security_v33_ro_subtitle"
+                    android:textAppearance="@style/TextAppearance.LingMou.Body.Soft"
+                    android:textColor="@color/ink_secondary" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.LingMou.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_4">
+
+                        <TextView
+                            android:id="@+id/tvRoFileName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                            android:textColor="@color/ink" />
+
+                        <TextView
+                            android:id="@+id/tvRoPath"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <TextView
+                            android:id="@+id/tvRoMeta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/ink_secondary" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="@dimen/space_3"
+                            android:background="@color/divider" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_3"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/security_v33_ro_quarantine"
+                                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                                android:textColor="@color/ink" />
+
+                            <TextView
+                                android:id="@+id/tvRoQuarantineBadge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/core_ui_bg_badge_aqua"
+                                android:paddingStart="@dimen/space_2"
+                                android:paddingTop="2dp"
+                                android:paddingEnd="@dimen/space_2"
+                                android:paddingBottom="2dp"
+                                android:text="@string/security_v33_ro_quarantine_kept"
+                                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                                android:textColor="@color/aqua" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:text="@string/security_v33_ro_quarantine_note"
+                            android:textAppearance="@style/TextAppearance.LingMou.Meta"
+                            android:textColor="@color/ink_tertiary" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:background="@drawable/core_ui_bg_note_amber"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_3">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/security_v33_ro_warn_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.Body"
+                        android:textColor="@color/amber"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_1"
+                        android:text="@string/security_v33_ro_warn_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/on_amber_container" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_5">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRoPrimary"
+                style="@style/Widget.LingMou.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:tag="security.remove_original.system"
+                android:text="@string/security_v33_ro_primary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRoSecondary"
+                style="@style/Widget.LingMou.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:maxLines="2"
+                android:tag="security.remove_original.cancel"
+                android:text="@string/security_v33_ro_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

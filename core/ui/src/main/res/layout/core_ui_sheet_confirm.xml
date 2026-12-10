@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/core_ui_bg_sheet"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/page_margin"
+    android:paddingTop="@dimen/space_2"
+    android:paddingEnd="@dimen/page_margin"
+    android:paddingBottom="@dimen/space_5">
+
+    <View
+        android:layout_width="39dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/core_ui_bg_sheet_handle" />
+
+    <TextView
+        android:id="@+id/tvSheetEyebrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:textAppearance="@style/TextAppearance.LingMou.Eyebrow"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvSheetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_1"
+        android:textAppearance="@style/TextAppearance.LingMou.Section" />
+
+    <TextView
+        android:id="@+id/tvSheetMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:lineSpacingExtra="3dp"
+        android:textAppearance="@style/TextAppearance.LingMou.Body.Soft" />
+
+    <TextView
+        android:id="@+id/tvSheetNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:background="@drawable/core_ui_bg_note_amber"
+        android:lineSpacingExtra="3dp"
+        android:padding="@dimen/space_3"
+        android:textAppearance="@style/TextAppearance.LingMou.Meta"
+        android:textColor="@color/on_amber_container"
+        android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSheetConfirm"
+        style="@style/Widget.LingMou.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/button_height"
+        android:layout_marginTop="@dimen/space_4" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSheetCancel"
+        style="@style/Widget.LingMou.Button.Text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/button_height"
+        android:layout_marginTop="@dimen/space_1" />
+</LinearLayout>

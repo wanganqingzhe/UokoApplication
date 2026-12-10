@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <activity
+            android:name=".ui.OperationLogActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_OPERATION_LOG" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.SecurityCenterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_SECURITY" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.VaultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_VAULT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.CapabilityCenterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_CAPABILITY_CENTER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_5">20dp</dimen>
+    <dimen name="space_6">27dp</dimen>
+    <dimen name="space_7">40dp</dimen>
+
+    <dimen name="space_page">20dp</dimen>
+    <dimen name="space_grid">10dp</dimen>
+    <dimen name="space_card_gap">6dp</dimen>
+    <dimen name="space_section">27dp</dimen>
+
+    <dimen name="page_margin">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="radius_card">19dp</dimen>
+    <dimen name="radius_panel">17dp</dimen>
+    <dimen name="radius_sheet">27dp</dimen>
+    <dimen name="radius_medium">14dp</dimen>
+    <dimen name="radius_small">10dp</dimen>
+    <dimen name="radius_chip">20dp</dimen>
+    <dimen name="radius_thumb">16dp</dimen>
+    <dimen name="radius_pill">100dp</dimen>
+
+    <dimen name="grid_card_height">128dp</dimen>
+    <dimen name="search_height">48dp</dimen>
+    <dimen name="button_height">46dp</dimen>
+    <dimen name="topbar_height">56dp</dimen>
+    <dimen name="app_icon_size">39dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+
+    <dimen name="text_display">26sp</dimen>
+    <dimen name="text_title">26sp</dimen>
+    <dimen name="text_page_title">26sp</dimen>
+    <dimen name="text_section">18sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_row_title">14sp</dimen>
+    <dimen name="text_label">12sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_meta">12sp</dimen>
+    <dimen name="text_metric">24sp</dimen>
+
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="thumb_corner">16dp</dimen>
+</resources>

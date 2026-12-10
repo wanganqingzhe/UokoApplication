@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/core_ui_bg_page"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_1"
+        android:paddingTop="@dimen/space_1"
+        android:paddingEnd="@dimen/space_2"
+        android:paddingBottom="@dimen/space_2">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="@drawable/core_ui_no_feedback"
+            android:contentDescription="@string/action_back"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/ink" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/emg_scope_eyebrow"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/emg_scope_title"
+                android:textAppearance="@style/TextAppearance.LingMou.PageTitle"
+                android:textColor="@color/ink" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/page_margin"
+            android:paddingEnd="@dimen/page_margin"
+            android:paddingBottom="@dimen/space_6">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/emg_scope_section_apps"
+                    android:textAppearance="@style/TextAppearance.LingMou.Section"
+                    android:textColor="@color/ink" />
+
+                <TextView
+                    android:id="@+id/tvToggleAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/core_ui_no_feedback"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/touch_target"
+                    android:paddingStart="@dimen/space_2"
+                    android:text="@string/emg_scope_show_all"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/brand" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvAppsNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_1"
+                android:text="@string/emg_scope_apps_note"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary" />
+
+            <LinearLayout
+                android:id="@+id/layoutApps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/tvAppsEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3"
+                android:gravity="center"
+                android:text="@string/emg_scope_empty"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:text="@string/emg_scope_section_mode"
+                android:textAppearance="@style/TextAppearance.LingMou.Section"
+                android:textColor="@color/ink" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_grid"
+                android:background="@drawable/core_ui_bg_panel_soft"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/emg_mode_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/emg_mode_enabled"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/aqua" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/emg_mode_desc"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/emg_bg_pill_danger"
+                        android:paddingStart="10dp"
+                        android:paddingTop="2dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="2dp"
+                        android:text="@string/emg_mode_tier_high"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/danger" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_2"
+                        android:layout_weight="1"
+                        android:text="@string/emg_mode_row_high"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/emg_mode_row_high_desc"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/emg_bg_pill_amber"
+                        android:paddingStart="10dp"
+                        android:paddingTop="2dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="2dp"
+                        android:text="@string/emg_mode_tier_mid"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/amber" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_2"
+                        android:layout_weight="1"
+                        android:text="@string/emg_mode_row_mid"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/emg_mode_row_mid_desc"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/emg_bg_pill_aqua"
+                        android:paddingStart="10dp"
+                        android:paddingTop="2dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="2dp"
+                        android:text="@string/emg_mode_tier_none"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/on_aqua_container" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_2"
+                        android:layout_weight="1"
+                        android:text="@string/emg_mode_row_none"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/emg_mode_row_none_desc"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@drawable/core_ui_bg_panel_soft"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/emg_auth_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:id="@+id/tvAuthState"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/emg_auth_missing"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/amber"
+                        tools:text="未授权" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/emg_auth_note"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAuthorize"
+                    style="@style/Widget.LingMou.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:minHeight="@dimen/button_height"
+                    android:text="@string/emg_auth_action" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@drawable/core_ui_bg_panel_soft"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/emg_overlay_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:id="@+id/tvOverlayState"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/emg_overlay_missing"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/amber"
+                        tools:text="未授予" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/emg_overlay_note"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOverlay"
+                    style="@style/Widget.LingMou.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:minHeight="@dimen/button_height"
+                    android:text="@string/emg_overlay_action" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@drawable/core_ui_bg_panel_soft"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/emg_access_title"
+                        android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:id="@+id/tvAccessState"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/emg_access_off"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/amber"
+                        tools:text="未开启" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvAccessNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/emg_access_note_off"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAccess"
+                    style="@style/Widget.LingMou.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:minHeight="@dimen/button_height"
+                    android:text="@string/emg_access_action" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:text="@string/emg_revoke_section"
+                android:textAppearance="@style/TextAppearance.LingMou.Section"
+                android:textColor="@color/ink" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_grid"
+                android:background="@drawable/core_ui_bg_panel_soft"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="2dp"
+                    android:text="@string/emg_revoke_note"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary" />
+
+                <LinearLayout
+                    android:id="@+id/rowRevokeAuth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:paddingTop="@dimen/space_1"
+                    android:paddingBottom="@dimen/space_1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/emg_revoke_auth_title"
+                            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                            android:textColor="@color/ink" />
+
+                        <TextView
+                            android:id="@+id/tvRevokeAuthAction"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/space_2"
+                            android:text="@string/emg_revoke_open"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/brand" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/emg_revoke_auth_path"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/emg_revoke_auth_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink_tertiary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rowRevokeOverlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:paddingTop="@dimen/space_1"
+                    android:paddingBottom="@dimen/space_1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/emg_revoke_overlay_title"
+                            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                            android:textColor="@color/ink" />
+
+                        <TextView
+                            android:id="@+id/tvRevokeOverlayAction"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/space_2"
+                            android:text="@string/emg_revoke_open"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/brand" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/emg_revoke_overlay_path"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/emg_revoke_overlay_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink_tertiary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rowRevokeAccess"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:paddingTop="@dimen/space_1"
+                    android:paddingBottom="@dimen/space_1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/emg_revoke_access_title"
+                            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+                            android:textColor="@color/ink" />
+
+                        <TextView
+                            android:id="@+id/tvRevokeAccessAction"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="@dimen/space_2"
+                            android:text="@string/emg_revoke_open"
+                            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                            android:textColor="@color/brand" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/emg_revoke_access_path"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/emg_revoke_access_desc"
+                        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                        android:textColor="@color/ink_tertiary" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/emg_revoke_app_note"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_3"
+                android:background="@drawable/core_ui_bg_note_amber"
+                android:lineSpacingExtra="2dp"
+                android:padding="@dimen/space_3"
+                android:text="@string/emg_scope_tip"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/on_amber_container" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                style="@style/Widget.LingMou.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_5"
+                android:minHeight="@dimen/button_height"
+                android:text="@string/emg_scope_save" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBackHome"
+                style="@style/Widget.LingMou.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:minHeight="@dimen/button_height"
+                android:text="@string/emg_scope_back" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

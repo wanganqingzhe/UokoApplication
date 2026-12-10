@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brand_name">灵眸</string>
+    <string name="brand_tagline">看懂你的手机</string>
+    <string name="splash_tagline">看懂你的手机，但不越过你的边界</string>
+
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_continue">继续</string>
+    <string name="action_done">完成</string>
+    <string name="action_later">稍后再说</string>
+    <string name="action_retry">重试</string>
+    <string name="action_close">关闭</string>
+    <string name="action_back">返回</string>
+    <string name="action_settings">设置</string>
+    <string name="action_view_all">查看全部</string>
+    <string name="action_manage">管理</string>
+    <string name="action_start">开始</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_search">搜索</string>
+    <string name="action_more">更多</string>
+
+    <string name="section_quick_access">快速开始</string>
+    <string name="section_today">今天值得处理</string>
+    <string name="section_smart_albums">智能相册</string>
+
+    <string name="state_not_provided">系统未提供</string>
+    <string name="state_unknown">无法确定</string>
+    <string name="state_not_supported">当前系统版本不支持</string>
+    <string name="state_need_permission">需要授权后才能查看</string>
+    <string name="state_loading">正在整理…</string>
+    <string name="state_suggestion">建议关注</string>
+    <string name="state_checked">已核查</string>
+    <string name="state_local_only">本次分析仅在本机完成</string>
+    <string name="state_local_first">本地优先</string>
+    <string name="state_local_processing">本机处理 · 已开启</string>
+    <string name="state_cloud_off">云端增强已关闭</string>
+
+    <string name="sheet_eyebrow_recoverable">RECOVERABLE</string>
+    <string name="sheet_eyebrow_irreversible">IRREVERSIBLE</string>
+    <string name="sheet_eyebrow_check_first">BEFORE YOU SHARE</string>
+    <string name="sheet_eyebrow_not_allowed">NOT ALLOWED</string>
+    <string name="sheet_eyebrow_not_available">NOT AVAILABLE</string>
+
+    <string name="unit_items">%1$d 项</string>
+    <string name="unit_apps">%1$d 个应用</string>
+    <string name="unit_groups">%1$d 组</string>
+
+    <string name="capability_status_available">可用</string>
+    <string name="capability_status_permission">需要授权</string>
+    <string name="capability_status_limited">此设备受限</string>
+    <string name="capability_status_processing">处理中</string>
+    <string name="capability_status_unavailable">暂不可用</string>
+    <string name="capability_badge_desc">能力状态：%1$s</string>
+
+    <string name="response_label_fact">本次检测到的事实</string>
+    <string name="response_label_impact">影响范围</string>
+    <string name="response_alternatives_prefix">现在可以：%1$s</string>
+    <string name="response_data_note_default">本次没有读取或上传你的内容；全部处理仅在本机完成。</string>
+    <string name="response_data_note_read">本次只读取了你选择的内容，仅在本机处理，没有上传。</string>
+    <string name="response_data_note_uploaded">本次存在内容上传，请检查设置；灵眸默认不上传内容。</string>
+
+    <string name="cap_sheet_eyebrow">通用提示</string>
+    <string name="cap_sheet_title">确认继续当前操作？</string>
+    <string name="cap_sheet_message">请确认是否继续。你可以取消返回；点击确认后，灵眸才会按当前页面的选择执行操作。</string>
+    <string name="cap_sheet_current_label">当前操作</string>
+    <string name="cap_sheet_decision">由你决定 · 未点击“确认”前，不会执行操作。</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_margin">32dp</dimen>
+    <dimen name="space_page">32dp</dimen>
+    <dimen name="space_section">32dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="space_grid">14dp</dimen>
+    <dimen name="grid_card_height">152dp</dimen>
+
+    <dimen name="text_display">28sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_page_title">28sp</dimen>
+
+    <dimen name="search_height">52dp</dimen>
+</resources>

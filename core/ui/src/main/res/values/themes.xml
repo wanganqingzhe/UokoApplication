@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.LingMou" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_brand_container</item>
+
+        <item name="colorSecondary">@color/aqua</item>
+        <item name="colorOnSecondary">@color/bg</item>
+        <item name="colorSecondaryContainer">@color/aqua_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_aqua_container</item>
+
+        <item name="colorTertiary">@color/amber</item>
+        <item name="colorOnTertiary">@color/bg</item>
+        <item name="colorTertiaryContainer">@color/amber_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_amber_container</item>
+
+        <item name="colorSurface">@color/panel</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorSurfaceVariant">@color/surface_muted</item>
+        <item name="colorOnSurfaceVariant">@color/ink_secondary</item>
+        <item name="colorSurfaceContainer">@color/panel</item>
+        <item name="colorSurfaceContainerLow">@color/panel</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_muted</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_sunken</item>
+
+        <item name="colorOutline">@color/divider</item>
+        <item name="colorOutlineVariant">@color/divider_soft</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/bg</item>
+        <item name="colorErrorContainer">@color/danger_container</item>
+        <item name="colorOnErrorContainer">@color/danger</item>
+
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@drawable/core_ui_bg_page</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/nav_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_secondary</item>
+        <item name="android:textColorHint">@color/ink_tertiary</item>
+
+        <item name="android:colorControlHighlight">@android:color/transparent</item>
+        <item name="colorControlHighlight">@android:color/transparent</item>
+        <item name="android:selectableItemBackground">@drawable/core_ui_no_feedback</item>
+        <item name="selectableItemBackground">@drawable/core_ui_no_feedback</item>
+        <item name="android:selectableItemBackgroundBorderless">@drawable/core_ui_no_feedback</item>
+        <item name="selectableItemBackgroundBorderless">@drawable/core_ui_no_feedback</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+
+        <item name="materialCardViewStyle">@style/Widget.LingMou.Card</item>
+        <item name="toolbarStyle">@style/Widget.LingMou.Toolbar</item>
+        <item name="materialButtonStyle">@style/Widget.LingMou.Button</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.LingMou.Dialog</item>
+    </style>
+
+    <style name="Theme.LingMou.Secondary" parent="Theme.LingMou" />
+
+    <style name="Theme.LingMou.Splash" parent="Theme.LingMou">
+        <item name="android:windowBackground">@drawable/core_ui_bg_splash</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+
+    <style name="Widget.LingMou.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/divider_soft</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardBackgroundColor">@color/panel</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Card.Soft" parent="Widget.LingMou.Card">
+        <item name="strokeWidth">0dp</item>
+        <item name="cardBackgroundColor">@color/overlay_4</item>
+    </style>
+
+    <style name="Widget.LingMou.Card.Muted" parent="Widget.LingMou.Card">
+        <item name="cardBackgroundColor">@color/surface_muted</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.LingMou.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.LingMou.PageTitle</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.LingMou.Caption</item>
+        <item name="android:background">@color/transparent</item>
+        <item name="titleTextColor">@color/ink</item>
+        <item name="subtitleTextColor">@color/ink_tertiary</item>
+    </style>
+
+    <style name="Widget.LingMou.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/core_ui_btn_primary_bg</item>
+        <item name="android:textColor">@color/core_ui_btn_primary_text</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Button.Danger" parent="Widget.LingMou.Button">
+        <item name="backgroundTint">@color/danger</item>
+        <item name="android:textColor">@color/bg_deep</item>
+    </style>
+
+    <style name="Widget.LingMou.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/core_ui_btn_tonal_bg</item>
+        <item name="android:textColor">@color/on_brand_container</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textColor">@color/core_ui_btn_text</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="strokeColor">@color/stroke_strong</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">@dimen/radius_chip</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="chipMinHeight">32dp</item>
+        <item name="chipBackgroundColor">@color/core_ui_chip_bg</item>
+        <item name="chipStrokeColor">@color/core_ui_chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/core_ui_chip_text</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Chip.Assist" parent="Widget.Material3.Chip.Assist">
+        <item name="chipCornerRadius">@dimen/radius_chip</item>
+        <item name="android:textSize">@dimen/text_meta</item>
+        <item name="chipMinHeight">32dp</item>
+        <item name="chipBackgroundColor">@color/overlay_6</item>
+        <item name="android:textColor">@color/ink_secondary</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/stroke_soft</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/core_ui_switch_track</item>
+        <item name="thumbTint">@color/core_ui_switch_thumb</item>
+        <item name="thumbIconTint">@color/core_ui_switch_thumb_icon</item>
+        <item name="trackDecorationTint">@color/core_ui_switch_track</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.LingMou.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/transparent</item>
+        <item name="android:width">0dp</item>
+        <item name="android:height">0dp</item>
+    </style>
+
+    <style name="Widget.LingMou.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/core_ui_nav_item</item>
+        <item name="itemTextColor">@color/core_ui_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.LingMou.NavIndicator</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.LingMou.NavLabel</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.LingMou.NavLabel</item>
+        <item name="itemIconSize">22dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemPaddingTop">8dp</item>
+        <item name="itemPaddingBottom">8dp</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <item name="elevation">0dp</item>
+        <item name="android:background">@drawable/core_ui_bg_nav</item>
+    </style>
+
+
+    <style name="TextAppearance.LingMou.Eyebrow" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">@dimen/text_meta</item>
+        <item name="android:textColor">@color/ink_tertiary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.PageTitle" parent="TextAppearance.LingMou.Title">
+        <item name="android:textSize">@dimen/text_page_title</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.RowTitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_row_title</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Body.Soft" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/ink_secondary</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:lineSpacingMultiplier">1.45</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_section</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/ink_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/ink_tertiary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Meta" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_meta</item>
+        <item name="android:textColor">@color/ink_tertiary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.NavLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="TextAppearance.LingMou.Metric" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_metric</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ThemeOverlay.LingMou.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/sheet_bg</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorPrimary">@color/brand</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.LingMou.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.LingMou.Button.Text</item>
+    </style>
+
+    <style name="ThemeOverlay.LingMou.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.LingMou.BottomSheet</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+    </style>
+
+    <style name="ThemeOverlay_LingMou_CenteredDialog" parent="ThemeOverlay.Material3.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="colorSurface">@color/sheet_bg</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorPrimary">@color/brand</item>
+    </style>
+
+    <style name="Widget.LingMou.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@drawable/core_ui_bg_sheet</item>
+        <item name="backgroundTint">@null</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.LingMou.Sheet</item>
+    </style>
+
+    <style name="ShapeAppearance.LingMou.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/radius_sheet</item>
+        <item name="cornerSizeTopRight">@dimen/radius_sheet</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Widget.LingMou.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+</resources>

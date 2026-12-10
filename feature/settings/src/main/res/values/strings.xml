@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">设置</string>
+    <string name="settings_eyebrow">外观、扫描与本地历史</string>
+
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme_label">主题</string>
+    <string name="settings_theme_value">深色</string>
+    <string name="settings_theme_desc">浅色与跟随系统会在完成全量适配后提供</string>
+
+    <string name="settings_section_scan">扫描条件</string>
+    <string name="settings_scan_charging">仅在充电时扫描</string>
+    <string name="settings_scan_charging_desc">避免在电量紧张时占用资源</string>
+    <string name="settings_scan_wifi">仅在 Wi-Fi 下扫描</string>
+    <string name="settings_scan_wifi_desc">移动网络下不启动扫描</string>
+    <string name="settings_scan_note">这两项只决定扫描何时开始，不会修改任何系统设置。</string>
+
+    <string name="settings_section_history">本地历史</string>
+    <string name="settings_history_search">清空搜索历史</string>
+    <string name="settings_history_search_value">%1$d 条</string>
+    <string name="settings_history_search_confirm">清空后无法恢复，但不会影响已建立的本机索引。确定清空吗？</string>
+    <string name="settings_history_log">清空操作记录</string>
+    <string name="settings_history_log_value">%1$d 条</string>
+    <string name="settings_history_log_confirm">清空后无法查看历史操作，但不会影响已经完成的清理与恢复。确定清空吗？</string>
+    <string name="settings_history_empty">暂无记录</string>
+
+    <string name="settings_section_about">帮助与版本</string>
+    <string name="settings_intro">功能介绍</string>
+    <string name="settings_intro_action">重新查看</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_help_title">灵眸如何处理你的数据</string>
+    <string name="settings_help_desc">只在本机读取你授权的照片、视频与应用清单；不上传、不修改原始文件，删除索引也不会删除原图。</string>
+    <string name="settings_footer">所有分析默认在设备端完成。</string>
+</resources>

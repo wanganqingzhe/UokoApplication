@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">灵眸</string>
+
+    <string name="nav_home">首页</string>
+    <string name="nav_media">媒体</string>
+    <string name="nav_apps">应用</string>
+    <string name="nav_privacy">隐私</string>
+
+    <string name="onboarding_eyebrow">WELCOME</string>
+    <string name="onboarding_title">灵眸，只在你手机上工作</string>
+    <string name="onboarding_subtitle">整理照片、查看应用、少一点打扰。所有识别、比对与统计都在本机完成，不联网、不上传。</string>
+
+    <string name="onboarding_p1_title">本机处理</string>
+    <string name="onboarding_p1_desc">索引、重复内容比对、应用盘点都在设备上完成。云端增强默认关闭，关闭时不会上传任何照片、文件名或文字。</string>
+
+    <string name="onboarding_p2_title">不确定就说不确定</string>
+    <string name="onboarding_p2_desc">系统没有开放的信息，会显示“系统未提供”；识别不到的，标为“无法确定”。不用猜测值填空，也不用“危险”“中毒”这类词吓人。</string>
+
+    <string name="onboarding_p3_title">删除之前先预览</string>
+    <string name="onboarding_p3_desc">清理是“预览 → 确认 → 移入回收站 → 可恢复期”的流程。任何删除都能撤销，回收站保留期内随时可以恢复。</string>
+
+    <string name="onboarding_permission_title">第一次启动只申请一项能力</string>
+    <string name="onboarding_permission_desc">建立媒体索引需要读取照片与视频。你可以现在授权，也可以稍后在相册页授权；在此之前，其他功能照常可用。</string>
+    <string name="onboarding_permission_granted">已授权照片与视频，可以开始建立索引</string>
+    <string name="onboarding_permission_denied">还没有授权。相册相关功能会显示为“需要授权”，你可以随时在系统设置里打开。</string>
+
+    <string name="onboarding_start">开始使用</string>
+    <string name="onboarding_grant">现在授权照片与视频</string>
+    <string name="onboarding_note">使用情况、通知读取、无障碍等能力不会在启动时索取，可在隐私中心按需开启。</string>
+
+    <string name="intro_label">功能介绍</string>
+    <string name="intro_next">下一步</string>
+    <string name="intro_start">开始使用</string>
+    <string name="intro_finish">完成</string>
+    <string name="intro_footnote">所有识别与统计都在本机完成，不联网、不上传</string>
+
+    <string name="intro_p1_eyebrow">MEDIA</string>
+    <string name="intro_p1_title">相册，变成能搜的索引</string>
+    <string name="intro_p1_desc">只读取你授权的照片与视频，在本机建一份可搜索的索引。撤销权限即停止，不会在外留下副本。</string>
+    <string name="intro_p1_b1">按内容、时间或文字找到照片</string>
+    <string name="intro_p1_b2">整理重复图片与相似视频片段</string>
+    <string name="intro_p1_b3">清理前先预览，删除先进回收站</string>
+
+    <string name="intro_p2_eyebrow">APPS</string>
+    <string name="intro_p2_title">手机里装了什么，一次看清</string>
+    <string name="intro_p2_desc">应用管家把已安装的应用整理成清单，搜索后点一下就能打开，不必在桌面来回翻页。</string>
+    <string name="intro_p2_b1">按体积、来源、最近使用排序</string>
+    <string name="intro_p2_b2">搜索应用名，直达启动</string>
+    <string name="intro_p2_b3">详情页只展示系统公开的信息</string>
+
+    <string name="intro_p3_eyebrow">GUARD</string>
+    <string name="intro_p3_title">付款那一刻，多留 60 秒</string>
+    <string name="intro_p3_desc">灵眸紧急只在你选定的支付应用里检查本机环境：是否有远程控制类服务在运行、画面是否正投到别的屏幕。命中风险才会全屏锁定 60 秒，并写清为什么。</string>
+    <string name="intro_p3_b1">正常查余额、付款不会打扰</string>
+    <string name="intro_p3_b2">拦截页写明触发依据与核实建议</string>
+    <string name="intro_p3_b3">保护范围与开关都在你手里</string>
+</resources>

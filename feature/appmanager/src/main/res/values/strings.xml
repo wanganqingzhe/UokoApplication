@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appmanager_title">应用管家</string>
+    <string name="appmanager_subtitle">搜索、整理，点一下即可打开</string>
+    <string name="appmanager_eyebrow">设备概览 · %1$d 个应用</string>
+    <string name="appmanager_search_hint">搜索手机里的应用</string>
+    <string name="appmanager_search_count">%1$d 个</string>
+    <string name="appmanager_chip_all">全部 %1$d</string>
+    <string name="appmanager_chip_favorites">收藏 %1$d</string>
+    <string name="appmanager_chip_system">系统 %1$d</string>
+    <string name="appmanager_all_apps">全部应用</string>
+    <string name="appmanager_sort">按%1$s ▾</string>
+    <string name="appmanager_sort_title">排序方式</string>
+    <string name="appmanager_source">来源：%1$s</string>
+    <string name="appmanager_source_title">应用来源</string>
+
+    <string name="appmanager_storage_eyebrow">STORAGE OVERVIEW</string>
+    <string name="appmanager_storage_total">/ %1$s</string>
+    <string name="appmanager_storage_free">还有 %1$s 可用</string>
+    <string name="appmanager_storage_unknown">系统未提供存储信息</string>
+    <string name="appmanager_storage_note">仅显示 Android 可提供的数据</string>
+
+    <string name="appmanager_empty">还没有应用数据。点击重新采集，灵眸只读取应用名称、版本与权限状态。</string>
+    <string name="appmanager_search_empty">没有匹配的应用，换个关键词试试</string>
+    <string name="appmanager_recollect">重新采集</string>
+    <string name="appmanager_error">没能读取应用列表</string>
+    <string name="appmanager_error_desc">系统接口这次没有返回数据。应用列表只在本机读取，不会上传。</string>
+    <string name="appmanager_load_failed">读取应用列表失败，请稍后重试</string>
+    <string name="appmanager_collecting">正在采集应用信息…</string>
+    <string name="appmanager_watch">%1$d 个应用建议关注</string>
+    <string name="appmanager_no_watch">没有需要特别关注的应用</string>
+    <string name="appmanager_usage_missing">系统未提供最近使用时间</string>
+    <string name="appmanager_meta">%1$s · %2$s</string>
+    <string name="appmanager_permission_count">%1$d 项权限</string>
+    <string name="appmanager_permission_missing">权限系统未提供</string>
+
+    <string name="appmanager_item_more">更多</string>
+    <string name="appmanager_item_open_desc">打开 %1$s</string>
+    <string name="appmanager_item_more_desc">查看 %1$s 的详情</string>
+    <string name="appmanager_favorites">收藏</string>
+    <string name="appmanager_favorites_collapse">收起</string>
+    <string name="appmanager_favorites_expand">展开</string>
+    <string name="appmanager_favorites_empty">还没有收藏的应用，可在应用详情点亮星标</string>
+    <string name="appmanager_favorites_empty_title">没有匹配的收藏应用</string>
+    <string name="appmanager_recent">最近打开</string>
+    <string name="appmanager_recent_local">本机记录</string>
+    <string name="appmanager_recent_clear">清除</string>
+    <string name="appmanager_recent_cleared">已清空灵眸本机记录，系统数据不受影响</string>
+    <string name="appmanager_recent_item_meta">%1$s · 最近打开</string>
+    <string name="appmanager_open">打开</string>
+
+
+     但是我们在 面对这些情况的时候我们 也许不知道要怎么办但 是我们
+
+
+    <string name="app_detail_title">应用详情</string>
+    <string name="app_detail_eyebrow">这个应用能做什么，以及它正在读什么</string>
+    <string name="app_detail_section_basic">应用信息</string>
+    <string name="app_detail_version">版本</string>
+    <string name="app_detail_category">类别</string>
+    <string name="app_detail_category_line">%1$s · %2$s</string>
+    <string name="app_detail_system_visible">Android 可见清单</string>
+    <string name="app_detail_user_installed">用户安装</string>
+    <string name="app_detail_install_time">安装时间</string>
+    <string name="app_detail_size">存储占用</string>
+    <string name="app_detail_cache">缓存</string>
+    <string name="app_detail_size_value">%1$s（安装包 %2$s）</string>
+    <string name="app_detail_usage_value">%1$d 分钟 · 打开 %2$d 次</string>
+    <string name="app_detail_last_used">最近使用</string>
+    <string name="app_detail_no_local_record">灵眸无本机记录</string>
+    <string name="app_detail_usage_7d">近 7 天使用</string>
+    <string name="app_detail_installer">来源</string>
+    <string name="app_detail_section_permission">敏感权限</string>
+    <string name="app_detail_no_permission">系统未提供权限信息</string>
+    <string name="app_detail_section_hint">建议关注的点</string>
+    <string name="app_detail_no_hint">没有发现需要关注的点</string>
+    <string name="app_detail_section_explain">判断依据</string>
+    <string name="app_detail_result_note">状态以此设备的 Android 检测结果为准</string>
+
+    <string name="app_detail_quick_actions">快捷操作</string>
+    <string name="app_detail_open">检查是否可以打开</string>
+    <string name="app_detail_system_settings">查看应用信息</string>
+    <string name="app_detail_system_info_desc">由 Android 系统页面处理</string>
+    <string name="app_detail_permissions">权限与通知</string>
+    <string name="app_detail_permissions_desc">查看系统提供的权限状态</string>
+    <string name="app_detail_uninstall">卸载</string>
+    <string name="app_detail_uninstall_confirm">卸载会跳转到系统卸载页面，由系统完成确认与执行，灵眸不会直接删除任何应用数据。</string>
+    <string name="app_detail_uninstall_system">系统应用无法通过普通方式卸载，可在系统设置中停用</string>
+    <string name="app_detail_uninstall_hint">已收到卸载请求，正在打开系统页面…</string>
+    <string name="app_detail_launch_failed">这个应用打不开，可能已被停用</string>
+    <string name="app_detail_usage_missing">没有使用情况访问权限，无法给出最近使用时间</string>
+    <string name="app_detail_usage_hint">去授权</string>
+    <string name="app_detail_never_used">索引期内没有使用记录</string>
+
+    <string name="app_detail_favorite">收藏</string>
+    <string name="app_detail_unfavorite">取消收藏</string>
+    <string name="app_detail_favorite_added">已加入收藏</string>
+    <string name="app_detail_favorite_removed">已取消收藏</string>
+
+    <string name="launch_risk_title">打开前请核查这项风险</string>
+    <string name="launch_risk_fact">证据类别：%1$s；置信等级：%2$s；检查时间：%3$s。这是风险提示，不等同于确诊。</string>
+    <string name="launch_risk_impact">灵眸的本机规则将「%1$s」标为%2$s。这是风险提示，不等同于确诊；继续打开会离开灵眸并进入该应用。</string>
+    <string name="launch_risk_source">本机应用清单与敏感权限检查 · 仅风险线索，不等同于确诊</string>
+    <string name="launch_risk_alternatives">仍要打开 / 查看风险详情 / 取消并返回</string>
+    <string name="launch_risk_no_evidence">系统未提供证据类别</string>
+    <string name="launch_risk_confidence_watch">中等 · 仅风险线索</string>
+    <string name="launch_risk_confidence_attention">较高 · 仅风险线索</string>
+    <string name="launch_risk_confidence_none">系统未提供</string>
+    <string name="launch_risk_continue">仍要打开</string>
+    <string name="launch_risk_details">查看风险详情</string>
+    <string name="launch_risk_cancel">取消并返回</string>
+
+    <string name="launch_result_label">检测结果 · %1$s</string>
+    <string name="launch_failure_no_entry">这个应用暂时没有可用的打开入口</string>
+    <string name="launch_no_entry_impact">Android 没有返回可由灵眸调用的前台启动入口。这不代表所有系统应用都不能打开。</string>
+    <string name="launch_no_entry_alternatives">应用可能仍可由其他系统流程调用。</string>
+    <string name="launch_failure_blocked">手机暂时阻止了启动</string>
+    <string name="launch_blocked_impact">Android 或工作资料空间策略阻止了这次启动。灵眸不会尝试绕过系统策略。</string>
+    <string name="launch_failure_failed">刚才没能打开这个应用</string>
+    <string name="launch_failed_impact">灵眸已重新读取本机应用状态；你可以按新状态重试或查看应用信息。</string>
+    <string name="launch_failure_impact">应用列表、搜索词和筛选条件都保持不变；你可以换一个入口继续。</string>
+    <string name="launch_failure_alternatives">应用信息 / 系统保护 / 刷新应用状态 / 返回列表</string>
+    <string name="launch_action_app_info">打开 Android 应用信息</string>
+    <string name="launch_action_play_protect">打开 Play Protect</string>
+    <string name="launch_action_refresh">重新检查启动入口</string>
+    <string name="launch_action_retry">重新检查后重试</string>
+    <string name="launch_action_back">返回应用列表</string>
+    <string name="launch_refreshed">已重新读取本机应用状态</string>
+    <string name="launch_system_page_unavailable">这台手机没有可打开的系统页面，灵眸不会反复跳转</string>
+</resources>

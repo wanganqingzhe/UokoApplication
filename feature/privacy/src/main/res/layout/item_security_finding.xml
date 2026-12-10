@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.LingMou.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_4">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvFindingVerdict"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/core_ui_bg_badge_amber"
+                android:paddingStart="@dimen/space_2"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/space_2"
+                android:paddingBottom="2dp"
+                android:textAppearance="@style/TextAppearance.LingMou.Label"
+                android:textColor="@color/amber" />
+
+            <TextView
+                android:id="@+id/tvFindingEyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:text="@string/security_v33_evidence_eyebrow"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_secondary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFindingName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+            android:textColor="@color/ink" />
+
+        <TextView
+            android:id="@+id/tvFindingMeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+            android:textColor="@color/ink_secondary" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/space_3"
+            android:background="@color/divider" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="@dimen/space_7"
+                android:layout_height="wrap_content"
+                android:text="@string/security_v33_risk_label"
+                android:textAppearance="@style/TextAppearance.LingMou.Label" />
+
+            <TextView
+                android:id="@+id/tvRiskValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:maxLines="2"
+                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                android:textColor="@color/amber" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="@dimen/space_7"
+                android:layout_height="wrap_content"
+                android:text="@string/security_v33_evidence_clue"
+                android:textAppearance="@style/TextAppearance.LingMou.Label" />
+
+            <TextView
+                android:id="@+id/tvEvidenceValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:maxLines="2"
+                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                android:textColor="@color/ink" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="@dimen/space_7"
+                android:layout_height="wrap_content"
+                android:text="@string/security_v33_rule_label"
+                android:textAppearance="@style/TextAppearance.LingMou.Label" />
+
+            <TextView
+                android:id="@+id/tvRuleValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:maxLines="2"
+                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                android:textColor="@color/ink" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="@dimen/space_7"
+                android:layout_height="wrap_content"
+                android:text="@string/security_v33_sha_label"
+                android:textAppearance="@style/TextAppearance.LingMou.Label" />
+
+            <TextView
+                android:id="@+id/tvShaValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="middle"
+                android:gravity="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/aqua" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShaToggle"
+                style="@style/Widget.LingMou.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="0dp"
+                android:text="@string/security_v33_sha_view" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShaCopy"
+                style="@style/Widget.LingMou.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="0dp"
+                android:text="@string/security_v33_sha_copy" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:background="@drawable/core_ui_bg_panel_soft"
+            android:orientation="vertical"
+            android:padding="@dimen/space_3">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/security_v33_coverage_title"
+                    android:textAppearance="@style/TextAppearance.LingMou.Body"
+                    android:textColor="@color/ink" />
+
+                <TextView
+                    android:id="@+id/btnCoverageDetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/touch_target"
+                    android:gravity="center_vertical"
+                    android:text="@string/security_v33_coverage_detail"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/brand" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvCoverageChecked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/aqua"
+                app:drawableStartCompat="@drawable/ic_check" />
+
+            <TextView
+                android:id="@+id/tvCoverageUnscanned"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:drawablePadding="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/amber"
+                app:drawableStartCompat="@drawable/ic_info" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:text="@string/security_v33_suggestion"
+            android:textAppearance="@style/TextAppearance.LingMou.Section"
+            android:textColor="@color/ink" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFindingQuarantine"
+            style="@style/Widget.LingMou.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:tag="security.quarantine"
+            android:text="@string/security_v33_primary_quarantine" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFindingOther"
+            style="@style/Widget.LingMou.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:tag="security.finding.options"
+            android:text="@string/security_v33_secondary_other" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFindingRemove"
+            style="@style/Widget.LingMou.Button.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:tag="security.remove_original"
+            android:text="@string/security_v33_remove_original"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvFindingFooter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:gravity="center"
+            android:text="@string/security_v33_footer_note"
+            android:textAppearance="@style/TextAppearance.LingMou.Meta"
+            android:textColor="@color/ink_tertiary" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">搜索照片、视频、应用，或说一句话</string>
+    <string name="search_page_title">搜索</string>
+    <string name="search_local_marker">本机搜索</string>
+    <string name="search_result_count">找到 %1$d 项</string>
+    <string name="search_result_subtitle">按内容与本机索引匹配</string>
+    <string name="search_sort_relevance">相关度 ⌄</string>
+    <string name="search_adjust_hint">调整搜索 · 可编辑条件</string>
+    <string name="search_privacy_note">搜索只使用此设备已授权的媒体索引</string>
+    <string name="search_check_permission">检查授权</string>
+    <string name="search_match_basis">匹配依据：%1$s</string>
+    <string name="search_match_basis_none">匹配依据：文件名与本机索引</string>
+    <string name="search_media_type_photo">照片</string>
+    <string name="search_media_type_video">视频</string>
+    <string name="search_media_type_year">%1$s · %2$s</string>
+    <string name="search_unnamed_media">未命名媒体</string>
+    <string name="search_location_unknown">未知相册</string>
+    <string name="search_label_relevant">较相关</string>
+    <string name="search_eyebrow_recent">RECENT</string>
+    <string name="search_eyebrow_quick">TRY</string>
+    <string name="search_eyebrow_relax">RELAX</string>
+    <string name="search_recent_title">最近搜索</string>
+    <string name="search_quick_title">试试这些</string>
+    <string name="search_clear_history">清空记录</string>
+    <string name="search_empty_title">没有找到符合条件的内容</string>
+    <string name="search_empty_desc">可以放宽某个条件再试一次，下面的建议不需要重新输入整句话。</string>
+    <string name="search_error_title">读取本机索引时出错了</string>
+    <string name="search_error_desc">这次查询没有完成，原始文件没有受到影响。可以重试，或稍后重新扫描建立索引。</string>
+    <string name="search_retry">重试</string>
+    <string name="search_recent_empty">还没有搜索记录</string>
+    <string name="search_quick_1">去年夏天拍的照片</string>
+    <string name="search_quick_2">重复的视频</string>
+    <string name="search_quick_3">包含身份证的图片</string>
+    <string name="search_quick_4">支付类 App</string>
+    <string name="search_relax_title">调整搜索 · 选择一条可操作的路径</string>
+    <string name="search_source_album">来源：相册</string>
+    <string name="search_parsed_title">已理解为以下条件，可点标签删除</string>
+    <string name="search_index_missing">还没有媒体索引，先回首页完成一次扫描再搜索照片和视频</string>
+    <string name="search_media_meta">%1$s · %2$s · %3$s</string>
+    <string name="search_a11y_media_thumbnail">媒体缩略图</string>
+    <string name="search_app_meta">%1$s · %2$s</string>
+    <string name="search_app_meta_permission">%1$s · 已授予%2$s权限</string>
+</resources>

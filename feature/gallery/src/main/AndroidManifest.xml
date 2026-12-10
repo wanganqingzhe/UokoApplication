@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <activity
+            android:name=".ui.MediaDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_MEDIA_DETAIL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.DuplicateReviewActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_DUPLICATE_REVIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.CleanupResultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou" />
+
+        <activity
+            android:name=".ui.RecycleBinActivity"
+            android:exported="false"
+            android:theme="@style/Theme.LingMou">
+            <intent-filter>
+                <action android:name="com.uoko.action.OPEN_RECYCLE_BIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

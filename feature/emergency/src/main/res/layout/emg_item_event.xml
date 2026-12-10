@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_3"
+    android:background="@drawable/core_ui_bg_panel"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvEventTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+            android:textColor="@color/ink"
+            tools:text="最近一次紧急保护" />
+
+        <TextView
+            android:id="@+id/tvEventState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/emg_bg_pill_aqua"
+            android:paddingStart="@dimen/space_2"
+            android:paddingTop="3dp"
+            android:paddingEnd="@dimen/space_2"
+            android:paddingBottom="3dp"
+            android:textColor="@color/on_aqua_container"
+            android:textSize="@dimen/text_label"
+            tools:text="已解除" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:orientation="horizontal">
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="@color/danger" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_3"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvEventEvidence"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                android:textColor="@color/ink"
+                tools:text="高风险链接特征匹配" />
+
+            <TextView
+                android:id="@+id/tvEventMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary"
+                tools:text="今天 14:26 · 支付应用 · 规则 2026.11" />
+
+            <TextView
+                android:id="@+id/tvEventSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:lineSpacingExtra="2dp"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_secondary"
+                tools:text="命中高风险链接特征，灵眸启动 60 秒全屏紧急锁定，倒计时结束后已恢复支付场景。" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/emg_bg_inner_rule"
+            android:orientation="vertical"
+            android:padding="@dimen/space_3">
+
+            <TextView
+                android:id="@+id/tvDuration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ink"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="60 秒" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/emg_log_duration_label"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_2"
+            android:layout_weight="1"
+            android:background="@drawable/emg_bg_inner_rule"
+            android:orientation="vertical"
+            android:padding="@dimen/space_3">
+
+            <TextView
+                android:id="@+id/tvReleased"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ink"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="已完成" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/emg_log_release_label"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/space_4"
+        android:background="@color/divider_soft" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/emg_log_trade_title"
+            android:textAppearance="@style/TextAppearance.LingMou.RowTitle"
+            android:textColor="@color/ink" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/emg_log_trade_value"
+            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+            android:textColor="@color/aqua" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTradeDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/emg_log_trade_desc"
+        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+        android:textColor="@color/ink_tertiary" />
+
+    <LinearLayout
+        android:id="@+id/rowEvidence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_3"
+        android:background="@drawable/emg_bg_inner_rule"
+        android:clickable="true"
+        android:focusable="true"
+        android:minHeight="@dimen/touch_target"
+        android:orientation="vertical"
+        android:padding="@dimen/space_3">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/emg_log_evidence_title"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:drawableEnd="@drawable/ic_chevron_right"
+                android:drawablePadding="@dimen/space_1"
+                android:drawableTint="@color/brand"
+                android:gravity="center_vertical"
+                android:text="@string/emg_log_evidence_more"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/brand" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvEvidenceLine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:lineSpacingExtra="2dp"
+            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+            android:textColor="@color/ink_tertiary"
+            tools:text="本机规则 · 可疑链接命中" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvEvidenceDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:lineSpacingExtra="2dp"
+        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+        android:textColor="@color/ink_secondary"
+        android:visibility="gone"
+        tools:text="规则编号 EMG-R1 · 判定时间 14:26 · 锁定时长 60 秒"
+        tools:visibility="visible" />
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_2">
+
+    <TextView
+        android:id="@+id/tvTabLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/space_2"
+        android:textColor="@color/ink_tertiary"
+        android:textSize="@dimen/text_label" />
+
+    <View
+        android:id="@+id/viewTabIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/brand"
+        android:visibility="invisible" />
+</LinearLayout>

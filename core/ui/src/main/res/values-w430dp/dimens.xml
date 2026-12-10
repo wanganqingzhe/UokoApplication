@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="grid_card_height">136dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="space_grid">12dp</dimen>
+    <dimen name="search_height">50dp</dimen>
+</resources>

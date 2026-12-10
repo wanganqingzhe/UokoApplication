@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="bg">#0B1024</color>
+    <color name="bg_deep">#080B1B</color>
+    <color name="panel">#181F41</color>
+    <color name="panel_high">#1A2145</color>
+    <color name="bg_elevated">#20294E</color>
+    <color name="nav_bg">#0F142D</color>
+    <color name="nav_bg_scrim">#ED0F142D</color>
+
+    <color name="surface">#181F41</color>
+    <color name="surface_muted">#1E2549</color>
+    <color name="surface_sunken">#151B38</color>
+
+    <color name="ink">#F4F6FF</color>
+    <color name="ink_secondary">#99A3C1</color>
+    <color name="ink_tertiary">#6F7A9B</color>
+    <color name="ink_disabled">#4C5573</color>
+    <color name="state_disabled">#6F7A9B</color>
+
+    <color name="brand">#8A76FF</color>
+    <color name="brand_deep">#6F5AE8</color>
+    <color name="brand_container">#2A2456</color>
+    <color name="on_brand_container">#D9D2FF</color>
+
+    <color name="aqua">#61D7DC</color>
+    <color name="aqua_container">#17383F</color>
+    <color name="on_aqua_container">#B7F0F3</color>
+
+    <color name="amber">#FFB36B</color>
+    <color name="amber_container">#3A2A18</color>
+    <color name="on_amber_container">#FFD9B5</color>
+    <color name="amber_stroke">#4DFFB36B</color>
+    <color name="danger_stroke">#4DE8796F</color>
+
+    <color name="danger">#E8796F</color>
+    <color name="danger_container">#3B1F1E</color>
+
+    <color name="divider">#293151</color>
+    <color name="divider_soft">#232B4E</color>
+    <color name="scrim">#B3000000</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="thumb_placeholder">#1E2549</color>
+    <color name="thumb_mask">#66000000</color>
+
+    <color name="overlay_4">#0AFFFFFF</color>
+    <color name="overlay_6">#0FFFFFFF</color>
+    <color name="overlay_9">#17FFFFFF</color>
+    <color name="overlay_12">#1FFFFFFF</color>
+    <color name="stroke_soft">#1AFFFFFF</color>
+    <color name="stroke_strong">#33FFFFFF</color>
+    <color name="text_on_overlay">#A1FFFFFF</color>
+
+    <color name="tag_scrim">#800D1127</color>
+    <color name="toast_bg">#25315B</color>
+    <color name="toast_stroke">#4D61D7DC</color>
+    <color name="sheet_bg">#1A2145</color>
+    <color name="sheet_handle">#586488</color>
+
+    <color name="gradient_page_top">#0B1024</color>
+    <color name="gradient_page_bottom">#080B1B</color>
+    <color name="gradient_violet_start">#463D93</color>
+    <color name="gradient_violet_end">#302961</color>
+    <color name="gradient_blue_start">#1E3F63</color>
+    <color name="gradient_blue_end">#16264A</color>
+    <color name="gradient_aqua_start">#176A70</color>
+    <color name="gradient_aqua_end">#194A5B</color>
+    <color name="gradient_slate_start">#232A4D</color>
+    <color name="gradient_slate_end">#171D3A</color>
+    <color name="glow_violet">#4D8A76FF</color>
+
+    <color name="emergency_start">#5A2E36</color>
+    <color name="emergency_end">#2B1B2B</color>
+    <color name="emergency_glow">#4DE8796F</color>
+</resources>

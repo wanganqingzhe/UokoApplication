@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+local.properties
+*.hprof
+*.apk
+*.aab
+
+# IDE
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# OS
+Thumbs.db
+
+# 本地开发辅助（AI 截图/记忆/备份，不进仓库）
+.workbuddy/

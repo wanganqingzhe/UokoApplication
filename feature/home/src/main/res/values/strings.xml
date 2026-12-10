@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_app_name">灵眸</string>
+    <string name="home_tagline">看懂你的手机，但不越过你的边界</string>
+
+    <string name="home_greeting_morning">早上好</string>
+    <string name="home_greeting_noon">中午好</string>
+    <string name="home_greeting_afternoon">下午好</string>
+    <string name="home_greeting_evening">晚上好</string>
+    <string name="home_greeting_night">夜深了</string>
+    <string name="home_greeting_sub">%1$s · 内容都在本机处理</string>
+
+    <string name="home_search_hint">搜照片、视频或应用</string>
+
+    <string name="home_section_status">本机处理</string>
+    <string name="home_section_entries">快速进入</string>
+    <string name="home_status_label">本机索引状态</string>
+
+    <string name="home_status_idle_title">还没有建立本机索引</string>
+    <string name="home_status_idle_desc">开始后只在本机读取你授权的照片与视频，不上传任何内容</string>
+
+    <string name="home_status_no_permission_title">照片与视频权限未开启</string>
+    <string name="home_status_no_permission_desc">没有授权时无法建立索引，应用目录与隐私设置仍可正常使用</string>
+
+    <string name="home_status_scanning_title">正在读取本机内容</string>
+    <string name="home_status_paused_title">扫描已暂停</string>
+    <string name="home_status_done_title">索引可用</string>
+    <string name="home_status_done_desc">最近更新于 %1$s</string>
+    <string name="home_status_failed_title">扫描中断</string>
+    <string name="home_status_failed_desc">失败原因：%1$s</string>
+
+    <string name="home_status_gate_charging">已按你的设置暂停：连接充电器后才会继续</string>
+    <string name="home_status_gate_wifi">已按你的设置暂停：连接 Wi-Fi 后才会继续</string>
+    <string name="home_status_gate_storage">可用存储不足，扫描已暂停</string>
+    <string name="home_status_gate_hot">设备温度偏高，扫描已暂停</string>
+
+    <string name="home_scan_count">已处理 %1$s 项 · %2$s</string>
+    <string name="home_scan_count_total">已处理 %1$s / %2$s 项 · %3$s</string>
+
+    <string name="home_action_start">开始扫描</string>
+    <string name="home_action_pause">暂停</string>
+    <string name="home_action_resume">继续</string>
+    <string name="home_action_retry">重试</string>
+    <string name="home_action_grant">去开启权限</string>
+    <string name="home_action_force">仍要扫描</string>
+    <string name="home_action_rescan">重新扫描</string>
+
+    <string name="home_entry_duplicates">重复项</string>
+    <string name="home_entry_media">媒体</string>
+    <string name="home_entry_apps">应用</string>
+
+    <string name="home_meta_indexed">%1$s 张</string>
+    <string name="home_meta_no_index">未建索引</string>
+    <string name="home_meta_dup_groups">%1$d 组待确认</string>
+    <string name="home_meta_no_dup">暂无重复</string>
+    <string name="home_meta_apps">%1$d 个</string>
+    <string name="home_meta_unknown">系统未提供</string>
+
+    <string name="home_permission_denied">未获得照片与视频权限，可稍后在隐私中心重新开启</string>
+    <string name="home_meta_never">尚未完成过一次扫描</string>
+    <string name="home_meta_loading">读取中…</string>
+    <string name="home_error_permission">权限不足</string>
+    <string name="home_error_media">读取媒体信息失败</string>
+    <string name="home_error_database">写入本地索引失败</string>
+    <string name="home_error_storage">可用存储空间不足</string>
+    <string name="home_error_unknown">未知错误</string>
+    <string name="home_footer">所有分析默认在设备端完成。你可以随时在隐私中心暂停扫描或删除索引。</string>
+    <string name="home_status_loading_title">正在读取本机状态</string>
+    <string name="home_status_loading_desc">只读取本机索引与授权状态，不会扫描文件</string>
+
+    <string name="home_security_title">设备安全检查</string>
+    <string name="home_security_never">尚未检查 · 未检查区域不显示为安全</string>
+    <string name="home_security_last">上次检查：%1$s · 已检查 %2$d 项</string>
+    <string name="home_security_note">本机检查，不上传样本 · 点击查看范围与结果</string>
+    <string name="home_capabilities_title">灵眸能做什么</string>
+    <string name="home_cap_media">媒体搜索</string>
+    <string name="home_cap_vision">视觉识别（OCR / 场景）</string>
+    <string name="home_cap_duplicates">重复项整理</string>
+    <string name="home_cap_video">视频理解</string>
+    <string name="home_cap_apps">应用管家</string>
+    <string name="home_cap_privacy">隐私中心</string>
+    <string name="home_cap_vault">保险箱</string>
+    <string name="home_cap_security">设备安全检查</string>
+    <string name="home_cap_notifications">通知整理</string>
+    <string name="home_cap_interference">干扰减少</string>
+    <string name="home_cap_automation">自动化与提醒</string>
+    <string name="home_cap_index">本地多源索引</string>
+    <string name="home_cap_share_check">分享前检查</string>
+    <string name="home_capability_desc">%1$s，点击查看能力状态或进入</string>
+    <string name="home_capability_authorize">去授权</string>
+    <string name="home_capability_fallback">看看替代方式</string>
+    <string name="home_capability_recheck">重新检测</string>
+    <string name="home_capability_unchanged">重新检测后「%1$s」状态没有变化，灵眸不会反复请求</string>
+    <string name="home_capability_no_page">本机没有可打开的系统设置页，灵眸不会反复跳转</string>
+    <string name="home_capability_limited_title">这一步，手机暂时不支持</string>
+    <string name="home_capability_limited_impact">该能力在当前版本尚未开放实现；灵眸不会隐藏入口，也不会用虚构数据填充页面。其他本机功能不受影响。</string>
+    <string name="home_capability_limited_source">SSRD V4.2 §10 交付阶段 B / C</string>
+    <string name="home_capability_limited_alt">看看可用的基础功能 / 关闭</string>
+    <string name="home_cap_limited_f09">干扰减少需要管理用户自有的网络与通知规则；当前版本尚未实现规则编辑器，也不会去控制第三方应用界面或自动点击广告。灵眸不隐藏这个入口。</string>
+    <string name="home_cap_limited_f10">自动化与提醒依赖系统调度权限；当前版本尚未实现规则构建器，因此不会创建任何后台任务，也不会强迫你关闭省电策略。</string>
+    <string name="home_cap_limited_f11">本地多源索引需要你逐项授权媒体、文件、录音或日历；当前版本仅索引系统授权的照片，不会读取短信或通知全文。</string>
+
+    <string name="home_greeting_sub_v33">先看看手机今天的状态。</string>
+    <string name="home_search_hint_v33">找照片、文件，或问灵眸...</string>
+    <string name="home_section_entries_v33">快速开始</string>
+    <string name="home_section_action_all">查看全部</string>
+    <string name="home_health_label">本机状态</string>
+    <string name="home_health_explain">本机状态依据三项真实数据：本机索引是否建立、待确认重复内容、照片与视频授权。不是安全风险评分。</string>
+    <string name="home_security_badge_local">本机</string>
+    <string name="home_security_action">开始</string>
+    <string name="home_security_note_v33">照片与文件只在此设备处理，不上传云端</string>
+    <string name="home_eyebrow_vision">视觉搜索</string>
+    <string name="home_eyebrow_app">APP MANAGER</string>
+    <string name="home_eyebrow_cleanup">整理空间</string>
+    <string name="home_eyebrow_privacy">PRIVACY</string>
+    <string name="home_entry_photo_video">照片与视频</string>
+    <string name="home_entry_photo_video_sub">找图、整理片段</string>
+    <string name="home_entry_app_manager">应用管家</string>
+    <string name="home_entry_app_manager_sub">搜索并打开应用</string>
+    <string name="home_entry_cleanup">智能清理</string>
+    <string name="home_entry_cleanup_sub">先预览，再确认</string>
+    <string name="home_entry_privacy">隐私中心</string>
+    <string name="home_entry_privacy_sub">权限与本地索引</string>
+    <string name="home_section_today">今天值得留意</string>
+    <string name="home_suggest_badge_permission">权限</string>
+    <string name="home_suggest_badge_tidy">整理</string>
+    <string name="home_suggest_badge_local">本机</string>
+    <string name="home_suggest_permission">照片与视频权限未开启</string>
+    <string name="home_suggest_permission_action">前往授权</string>
+    <string name="home_suggest_duplicates">有 %1$d 组重复内容待确认</string>
+    <string name="home_suggest_duplicates_action">查看建议</string>
+    <string name="home_suggest_indexed">本机索引已建立，可搜索照片与视频</string>
+    <string name="home_suggest_indexed_action">查看媒体</string>
+    <string name="home_entry_emergency">灵眸紧急</string>
+    <string name="home_entry_emergency_sub">支付保护 · 发现风险才拦截</string>
+    <string name="home_emergency_state_off">尚未开启</string>
+    <string name="home_emergency_state_active">保护中</string>
+    <string name="home_emergency_state_paused">已暂停</string>
+    <string name="home_emergency_state_auth">待授权</string>
+</resources>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cc_title">能力中心</string>
+    <string name="cc_eyebrow">都在这台手机上</string>
+    <string name="cc_intro">下面五项都能点开。标记「此设备受限」的能力也能进入查看真实状态、管理你自己的规则；灵眸不隐藏入口，也不显示假数据。</string>
+    <string name="cc_footer">所有规则与偏好只保存在本机，可随时删除。灵眸不上传、不控制第三方应用、不创建后台任务。</string>
+
+    <string name="cc_f08_title">通知整理</string>
+    <string name="cc_f08_desc">通知读取是可选敏感授权。灵眸不读取未授权的通知内容，也不替你自动屏蔽关键通知；这里只管理你自己的排除名单与暂停偏好。</string>
+    <string name="cc_f08_authorize">去系统开启通知使用权</string>
+    <string name="cc_f08_channels">查看应用通知渠道</string>
+    <string name="cc_f08_pause">暂停整理</string>
+    <string name="cc_f08_resume">继续整理</string>
+    <string name="cc_f08_add_app">添加排除应用</string>
+    <string name="cc_f08_add_app_hint">输入应用包名</string>
+    <string name="cc_f08_excluded_empty">还没有排除任何应用</string>
+    <string name="cc_f08_excluded_remove">移除</string>
+    <string name="cc_f08_status_on">通知使用权已开启：可在系统设置里管理分类与渠道</string>
+    <string name="cc_f08_status_off">通知使用权未开启：不显示任何通知内容或假数据</string>
+    <string name="cc_f08_paused">整理已暂停</string>
+    <string name="cc_f08_running">整理偏好已启用（仅本机保存）</string>
+
+    <string name="cc_f09_title">干扰减少</string>
+    <string name="cc_f09_desc">只管理你自己写下的域名规则与白名单，可预览、关闭、恢复。不控制第三方 App 界面、不自动点击广告、不绕过付费或计费，也不与其他 VPN 冲突。</string>
+    <string name="cc_f09_add_block">添加屏蔽规则</string>
+    <string name="cc_f09_add_allow">添加白名单</string>
+    <string name="cc_f09_hint">输入域名，如 ads.example.com</string>
+    <string name="cc_f09_empty">还没有域名规则</string>
+    <string name="cc_f09_block_label">屏蔽</string>
+    <string name="cc_f09_allow_label">白名单</string>
+    <string name="cc_f09_disable">停用</string>
+    <string name="cc_f09_enable">启用</string>
+    <string name="cc_f09_remove">删除</string>
+    <string name="cc_f09_clear_all">清空全部规则</string>
+    <string name="cc_f09_clear_confirm">将删除全部域名规则与白名单，此操作无法撤销。确定清空吗？</string>
+    <string name="cc_f09_dns">查看系统 DNS 设置说明</string>
+    <string name="cc_f09_dns_desc">灵眸不启动 VPN。若要整机 DNS 过滤，请在系统「私人 DNS / VPN」设置里自行配置；这里只保存你的自有规则，不实时拦截网络请求。</string>
+    <string name="cc_f09_invalid">域名无效或已存在，请检查后重试</string>
+    <string name="cc_input_empty">输入不能为空</string>
+
+    <string name="cc_f10_title">自动化与提醒</string>
+    <string name="cc_f10_desc">用「当… 并且… 就…」写下本地规则。本版只保存规则文本，不创建后台任务或闹钟；系统调度可能延迟，灵眸不强迫你关闭省电策略。</string>
+    <string name="cc_f10_add">写一条规则</string>
+    <string name="cc_f10_dialog_message">规则只保存在本机，不会创建后台任务或闹钟。</string>
+    <string name="cc_f10_label_trigger">当</string>
+    <string name="cc_f10_label_condition">并且（可留空）</string>
+    <string name="cc_f10_label_action">就</string>
+    <string name="cc_f10_hint_trigger">如：到家</string>
+    <string name="cc_f10_hint_condition">如：手机在充电</string>
+    <string name="cc_f10_hint_action">如：提醒我备份</string>
+    <string name="cc_f10_empty">还没有规则</string>
+    <string name="cc_f10_rule_format">当 %1$s %2$s 就 %3$s</string>
+    <string name="cc_f10_rule_and">并且 %1$s</string>
+    <string name="cc_f10_battery">电池优化设置说明</string>
+    <string name="cc_f10_battery_desc">如果未来启用系统调度，系统可能因省电策略延迟触发。灵眸只提供系统设置路径，不会要求你关闭省电，也不会偷偷在后台执行动作。</string>
+    <string name="cc_f10_invalid">「当」和「就」不能为空</string>
+
+    <string name="cc_f11_title">本地多源索引</string>
+    <string name="cc_f11_desc">每类来源单独开关、单独删除。本版真实索引只建立在系统授权的媒体内容上；不索引短信与通知全文，也不读取其他 App 私有沙箱。</string>
+    <string name="cc_f11_media_real">媒体照片与视频 · 真实本机索引</string>
+    <string name="cc_f11_unavailable">本版未提供索引引擎</string>
+    <string name="cc_f11_enable">开启</string>
+    <string name="cc_f11_disable">关闭</string>
+    <string name="cc_f11_delete">删除</string>
+    <string name="cc_f11_delete_confirm">将清除「%1$s」在本功能里保存的开关与记录，不影响其他来源，也不删除手机里的原始文件。确定吗？</string>
+    <string name="cc_f11_cleared">已清除「%1$s」的本地索引设置</string>
+
+    <string name="cc_f12_title">分享前检查</string>
+    <string name="cc_f12_desc">在媒体详情页点「分享」时，灵眸先在本机提示可能包含的证件号、二维码、地址、联系人等敏感内容，再由你决定是否交给系统分享面板。检测不是绝对可靠，只说「可能包含」。</string>
+    <string name="cc_f12_go_media">去媒体页体验</string>
+    <string name="cc_f12_info">了解检测说明</string>
+    <string name="cc_f12_check_note">分享按钮在媒体详情页；可以返回编辑、继续分享，或只分享一份副本。灵眸不上传被分享的内容。</string>
+
+    <string name="cc_rule_disabled">已停用</string>
+    <string name="cc_rule_enabled">已启用</string>
+    <string name="cc_rule_saved">已保存到本机</string>
+    <string name="cc_rule_removed">已删除</string>
+    <string name="cc_rule_cleared">已清空</string>
+    <string name="cc_system_page_unavailable">本机没有可打开的系统设置页，灵眸不会反复跳转</string>
+</resources>

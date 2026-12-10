@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/responseRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_5"
+        android:paddingEnd="@dimen/space_5"
+        android:paddingTop="@dimen/space_5"
+        android:paddingBottom="@dimen/space_6">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivPupil"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@string/brand_name"
+                android:src="@drawable/core_ui_ic_pupil" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_3"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvResponseCode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                    android:textColor="@color/ink_tertiary"
+                    tools:text="CAPABILITY_OS_LIMIT" />
+
+                <com.uoko.core.ui.widget.CapabilityBadge
+                    android:id="@+id/badgeStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_1" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnResponseClose"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/core_ui_no_feedback"
+                android:contentDescription="@string/action_close"
+                android:src="@drawable/ic_close"
+                app:tint="@color/ink_secondary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvResponseTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:textAppearance="@style/TextAppearance.LingMou.Section"
+            android:textColor="@color/ink"
+            android:textSize="22sp"
+            tools:text="这一步，手机暂时不支持" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:background="@drawable/core_ui_bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/space_4">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/response_label_fact"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/brand" />
+
+            <TextView
+                android:id="@+id/tvResponseFact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.LingMou.Body"
+                android:textColor="@color/ink"
+                tools:text="系统没有可响应 ACTION_OPEN_DOCUMENT 的组件。" />
+
+            <TextView
+                android:id="@+id/tvResponseSystemDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.LingMou.Caption"
+                android:textColor="@color/ink_tertiary"
+                tools:text="Android 14（API 34）" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:text="@string/response_label_impact"
+            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+            android:textColor="@color/ink_tertiary" />
+
+        <TextView
+            android:id="@+id/tvResponseImpact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:textAppearance="@style/TextAppearance.LingMou.Body"
+            android:textColor="@color/ink" />
+
+        <TextView
+            android:id="@+id/tvResponseDataNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:drawableStart="@drawable/ic_check"
+            android:drawablePadding="@dimen/space_2"
+            android:gravity="center_vertical"
+            android:textAppearance="@style/TextAppearance.LingMou.Caption"
+            android:textColor="@color/ink_secondary"
+            app:drawableTint="@color/aqua"
+            tools:text="@string/response_data_note_default" />
+
+        <TextView
+            android:id="@+id/tvResponseAlternatives"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:textAppearance="@style/TextAppearance.LingMou.Body"
+            android:textColor="@color/ink_secondary" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResponsePrimary"
+            style="@style/Widget.LingMou.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_5"
+            android:visibility="gone"
+            tools:text="看看替代方式" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResponseSecondary"
+            style="@style/Widget.LingMou.Button.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:visibility="gone"
+            tools:text="打开系统设置" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResponseTertiary"
+            style="@style/Widget.LingMou.Button.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:visibility="gone"
+            tools:text="知道了" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResponseQuaternary"
+            style="@style/Widget.LingMou.Button.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:text="返回列表" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

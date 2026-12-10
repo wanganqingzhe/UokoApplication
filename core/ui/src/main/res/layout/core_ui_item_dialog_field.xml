@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvFieldLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.LingMou.Caption"
+        android:textColor="@color/ink_tertiary" />
+
+    <EditText
+        android:id="@+id/etFieldValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/core_ui_bg_input_underline"
+        android:imeOptions="actionNext"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:maxLines="1"
+        android:minHeight="@dimen/touch_target"
+        android:paddingStart="0dp"
+        android:paddingTop="@dimen/space_2"
+        android:paddingEnd="0dp"
+        android:paddingBottom="@dimen/space_2"
+        android:singleLine="true"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/ink_tertiary"
+        android:textSize="@dimen/text_body" />
+</LinearLayout>

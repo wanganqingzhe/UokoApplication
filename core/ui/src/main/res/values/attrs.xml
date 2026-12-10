@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SquareImageView">
+        <attr name="aspectRatio" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="RingProgressView">
+        <attr name="ringProgress" format="integer" />
+        <attr name="ringStrokeWidth" format="dimension" />
+        <attr name="ringColor" format="color" />
+        <attr name="ringTrackColor" format="color" />
+    </declare-styleable>
+</resources>
